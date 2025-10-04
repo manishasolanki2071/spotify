@@ -1,5 +1,7 @@
 # Spotify-clone
 
+[Click here to view the project](https://manishasolanki2071.github.io/Spotify_Clone/)
+
 ## Overview
 
 The Spotify Clone is a front-end web project that replicates the UI/UX of Spotify's web player. It includes a responsive layout, a sidebar navigation menu, a music player, and interactive elements similar to the original Spotify interface.
